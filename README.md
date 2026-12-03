@@ -2,6 +2,10 @@
 
 # Laravel Rust SSRF Guard
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-ssrf-guard?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-ssrf-guard/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-ssrf-guard/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-ssrf-guard?style=flat-square)](LICENSE.md)
+
 Fetch user-supplied URLs in [Laravel for Rust](https://laravel.com/rust) without server-side request forgery. A request goes out only when every address the host resolves to is public. The connection is then pinned to exactly those checked addresses, so there's no DNS-rebinding window. Every redirect hop is checked and pinned again, and the response size is capped while it streams.
 
 Rust port of [jeffersongoncalves/laravel-ssrf-guard](https://github.com/jeffersongoncalves/laravel-ssrf-guard). It uses reqwest directly, because pinning DNS (the PHP version's `CURLOPT_RESOLVE`) needs `resolve_to_addrs`, which the framework's HTTP client doesn't expose.
