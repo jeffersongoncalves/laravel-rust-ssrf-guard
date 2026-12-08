@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-ssrf-guard](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-ssrf-guard = "0.2"
+jeffersongoncalves-laravel-rust-ssrf-guard = "0.2"
 ```
 
 ```rust
